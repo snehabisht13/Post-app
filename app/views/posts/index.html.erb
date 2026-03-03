@@ -1,0 +1,22 @@
+
+<h1 class="text-center">All Posts</h1>
+
+<% if @posts.empty? %>
+  <p class="empty-message">No posts available yet. 🌱</p>
+<% else %>
+  <p class="subheading">Check out the latest posts below:</p>
+  <div class="all-card">
+  <% @posts.each do |post| %>
+    <div class="card mb-3 post-card">
+      <div class="card-body">
+        <% if post.image.attached? %>
+          <%= image_tag post.image, class: "img-fluid" %>
+        <% end %>
+        <h5 class="card-title"><%= post.user[:email] %></h5>
+        <p class="card-text"><%= post.description %></p>
+      </div>
+    </div>
+  <% end %>
+  </div>
+<% end %>
+

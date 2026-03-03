@@ -1,0 +1,24 @@
+
+    <div class="container">
+        <!-- Welcome Section -->
+        <div class="welcome">
+            <h1>Welcome to Your Space! 🌟</h1>
+            <p>Feel free to share your thoughts, ideas, and creativity with the world!</p>
+        </div>
+
+        <!-- Action Buttons -->
+        <% if user_signed_in? %>
+        <div class="action-buttons">
+            <a href="/posts/new"><button class="add-post">+ Add a Post</button></a>
+            <a href="/posts"><button class="all-posts">All Posts 📚</button></a>
+        </div>
+        <%else%>
+        <div class="action-buttons">
+            <a href="/users/sign_up"><button class="sign-up">Sign Up</button></a>
+            <a href="/users/sign_in"><button class="sign-in">Sign In</button></a>
+        </div>
+        <%end%>
+
+
+       
+    </div>

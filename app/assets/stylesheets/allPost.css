@@ -1,0 +1,77 @@
+/* General Styles for the All Posts Page */
+h1 {
+    font-size: 2.5em;
+    color: #ff6f61; /* Matching color for headings */
+    margin-bottom: 20px;
+}
+
+.empty-message {
+    text-align: center;
+    font-size: 1.2em;
+    color: #777;
+    margin-top: 30px;
+}
+
+.subheading {
+    text-align: center;
+    font-size: 1.3em;
+    color: #444;
+    margin-top: 20px;
+}
+
+/* Card Styling */
+.post-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 540px;
+    margin: 20px auto; /* Center cards horizontally and add vertical spacing */
+    transition: box-shadow 0.3s ease;
+}
+
+.post-card:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); /* Hover effect to highlight cards */
+}
+
+/* Card Body */
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.5em;
+    color: #ff6f61;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 1.1em;
+    color: #555;
+}
+
+/* Image Styling */
+.img-fluid {
+    border-radius: 8px;
+    margin-bottom: 15px;
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+}
+.all-card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; /* Space between cards */
+}
+
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2em; /* Smaller title on mobile */
+    }
+
+    .post-card {
+        max-width: 90%; /* Take up more space on smaller screens */
+    }
+}
